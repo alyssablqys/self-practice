@@ -1,0 +1,59 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	while (true)
+	{
+		double a,b,x;
+		char auswahl;
+
+		cout << "Erste Zahl: ";
+		cin >> a;
+
+		if (a == 0)
+		{
+			cout << "Programm wird beendet" << endl;
+			return 0;
+		} 
+
+		cout << "Zweite Zahl: ";
+		cin >> b;
+		cout << "Operator: ";
+		cin >> auswahl;
+
+			switch (auswahl)
+			{
+			case '+':
+				x = a + b;
+				cout << "Ergebniss: " << x << endl;
+				break;
+
+			case '-':
+				x = a - b;
+				cout << "Ergebniss: " << x << endl;
+				break;
+
+			case '/':
+				if (b == 0)
+				{
+					cout << "Fehler :Division durch 0 ist nicht erlaubt!" << endl;
+				}
+
+				else
+				{
+					x = a / b;
+					cout << "Ergebniss: " << x << endl;
+				}
+				break;
+
+			case '*':
+				x = a * b;
+				cout << "Ergebniss: " << x << endl;
+				break;
+
+			default:
+				cout << "Operation ist nocht bekannt" << endl;
+			}
+	}
+}
