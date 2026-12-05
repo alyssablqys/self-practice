@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+//Funktion
+float sqr(float a) //here, a is parameter (Uebergabeparameter)
+{
+	return a * a; // its job is to receive a value from wherever the function is clled
+}
+
+int main()
+{
+	float result;
+	float a; //here, a is Variable (they have diff jobs)
+	cout << "Bitte geben Sie ihre Zahl ein: ";
+	cin >> a;
+
+	result = sqr(a);
+	cout << "Ergebnis: " << result;
+}
