@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+bool istgerade(int a)
+{
+    if (a % 2 == 0)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
+}
+
+int main()
+{
+	int a;
+	
+	cout << "Messwert: ";
+	cin >> a;
+
+    if (istgerade(a))
+    {
+        cout << "Die Zahl ist gerade";
+    }
+
+    else
+    {
+        cout << "Die Zahl ist ungerade";
+    }
+}
