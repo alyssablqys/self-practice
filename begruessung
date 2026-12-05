@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+//Funktion
+void begruessung(string a, int b) //void means the function does not return a value
+{
+	cout << "Hallo " << a << endl;
+	cout << "Du bist " << b << " Jahre alt" << endl;
+}
+
+int main()
+{
+	string name; //char only stores ONE character
+	int alt;
+
+	cout << "Bitte geben Sie Ihren Name ein: ";
+	cin >> name;
+	cout << "Bitte geben Sie Ihr Alter ein: ";
+	cin >> alt;
+
+	begruessung(name, alt); //sebab guna void, theres nothing to print using cout
+}
