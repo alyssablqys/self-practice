@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+bool eintritterlaub(int age, char ticket)
+{
+	if (age > 15 && ticket =='j')
+	{
+		return true;
+	}
+
+	else
+	{
+		return false;
+	}
+}
+
+int main()
+{
+	int age;
+	char ticket;
+
+	while (true)
+	{
+		cout << "Alter: ";
+		cin >> age;
+		cout << "Ticket vorhanden? (j/n)" << endl;
+		cin >> ticket;
+
+		if (eintritterlaub(age, ticket))
+		{
+			cout << "Eintritt erlaubt" << endl;
+		}
+
+		else
+		{
+			cout << "Eintritt nicht erlaubt" << endl;
+		}
+	}
+}
