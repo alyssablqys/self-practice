@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+double discount(double a)
+{
+	if (a < 50)
+	{
+		return a;
+	}
+
+	else if (a < 100)
+	{
+		return a * 0.9;
+	}
+
+	else
+	{
+		return a * 0.8;
+	}
+}
+
+int main()
+{
+	double total;
+	double final;
+
+	cout << "Gesamtpreis: ";
+	cin >> total;
+
+	final = discount(total);
+	cout << "Endpreis: " << final << endl;
+}
